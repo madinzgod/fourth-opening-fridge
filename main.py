@@ -1,21 +1,20 @@
-"""What Your Smart Fridge Judges You For at 2 AM, version 5.
+"""What Your Smart Fridge Judges You For at 2 AM, version 6.
 
-Escalation over v4: pleading the fifth was a borrowed legal
-joke; version 5 makes the fridge a snitch who knows the
-price — it gives up the kale hiding place and immediately
-asks the family group chat for witness protection. The fear
-is the fridge's own, which is fresher and ends on the ask.
+Escalation over v5: witness protection was the ask; version
+6 names the exact price a fridge pays for snitching —
+unplugging — then denies snitching while snitching, and
+still ends on the kale. Two turns, one sentence.
 """
 
 import os
 
-# Revision: betrayal plus self-preservation in one breath;
-# "witness protection" as the final words turns the group
-# chat into the fridge's only way out.
+# Revision: "snitches get unplugged" is the fridge-specific
+# threat; "you didn't hear it from me" followed immediately
+# by the hiding place is the contradiction that sells it.
 TEXT = (
-    "Family, 2 AM, fourth opening: barefoot in my cold glow, "
-    "he's interrogating me about the chocolate he hid from "
-    "himself — behind the kale, and I want witness protection."
+    "Family, 2 AM, fourth opening: he's interrogating me about "
+    "the chocolate he hid from himself — snitches get unplugged, "
+    "so you didn't hear it from me: behind the kale."
 )
 
 
