@@ -1,21 +1,20 @@
-"""What Your Smart Fridge Judges You For at 2 AM, version 1.
+"""What Your Smart Fridge Judges You For at 2 AM, version 2.
 
-The fridge reports to the family group chat. Rival titles are
-saturated with cheese, leftovers, cake and restraining orders,
-so this line takes a book angle instead: he keeps rereading the
-same shelf and hoping the story changes. Premise first (fourth
-opening, 2 AM), punchline in the final words.
+Escalation over v1: the book/plot-twist line still leaned on
+the saturated leftovers theme. Version 2 drops leftovers
+entirely for a fresher scene — he whispers an excuse to the
+eggs and leaves without eating, and the fridge closes by
+denying it is a museum. Premise first, punchline last.
 """
 
 import os
 
-# Revision: bare feet in the cold glow is the recognizable 2 AM
-# picture; dropping "same page" lets the plot-twist punchline
-# arrive sooner and land in the final words.
+# Revision: "just looking" is what people say in shops, not to
+# eggs at 2 AM; that mismatch is the joke, and "museum with
+# snacks" names it in the final words.
 TEXT = (
-    "Family, fourth opening at 2 AM: barefoot in my cold glow, "
-    "he rereads the same leftover rice like a book, still praying "
-    "for a plot twist."
+    "Family, 2 AM, fourth opening: he whispered 'just looking' "
+    "to the eggs and left — I am a fridge, not a museum with snacks."
 )
 
 
