@@ -1,21 +1,21 @@
-"""What Your Smart Fridge Judges You For at 2 AM, version 3.
+"""What Your Smart Fridge Judges You For at 2 AM, version 4.
 
-Escalation over v2: the museum line was a clean denial, but
-version 3 gives the fridge an active role — it betrays the
-chocolate he hid from himself at dinner, in the family group
-chat, and names the hiding place in the final words. Specific,
-relatable, and an angle the rival field has not saturated.
+Escalation over v3: same interrogation, two upgrades. The
+fridge now pleads the fifth and betrays him in the same
+breath, and the chocolate hides behind the kale — health-food
+camouflage is funnier than eggs and makes the final word the
+punchline. Premise, specificity and turn all stay.
 """
 
 import os
 
-# Revision: "hid from himself" is the recognizable diet move;
-# the fridge snitching on it to the whole family is the turn,
-# and "behind the eggs" lands the betrayal at the very end.
+# Revision: "I plead the fifth, but" is a second joke stacked
+# on the interrogation; ending on "kale" instead of "eggs"
+# makes the hiding place itself the laugh.
 TEXT = (
     "Family, 2 AM, fourth opening: barefoot in my cold glow, "
     "he's interrogating me about the chocolate he hid from "
-    "himself at dinner — it's behind the eggs."
+    "himself — I plead the fifth, but it's behind the kale."
 )
 
 
