@@ -1,22 +1,22 @@
-"""What Your Smart Fridge Judges You For at 2 AM, version 7.
+"""What Your Smart Fridge Judges You For at 2 AM, version 8.
 
-New angle after round 1: the chocolate/kale/witness-protection
-line ranked 1571/4416, so version 7 drops the hiding-place
-joke entirely. The fridge reports a man standing barefoot in
-its cold glow, opening it a fourth time at 2 AM, taking
-nothing again, and lands the turn on the last word: it is
-not a fridge anymore, it is his screensaver.
+Staged for the final interval. Version 7 (screensaver) took
+the round-2 slot; version 8 changes the angle completely:
+at the fourth 2 AM opening he reads every sauce label the
+way nobody reads terms and conditions, skips everything,
+eats plain rice standing up, and the fridge closes the
+report with the two words that finish the joke.
 """
 
 import os
 
-# Revision: cut the slow setup so the premise hits in the
-# first four words, kept the bare-feet/cold-glow specificity,
-# and left "screensaver" as the very last word.
+# Revision: premise first, family moved next to the verdict,
+# and "he accepted" left as the final two words so the
+# terms-and-conditions turn lands at the very end.
 TEXT = (
-    "2 AM, fourth opening: bare feet, cold glow, same "
-    "leftovers, taking nothing — family, I'm not a fridge "
-    "anymore, I'm his screensaver."
+    "2 AM, fourth opening: he read every sauce label like "
+    "terms and conditions, skipped everything, ate plain "
+    "rice standing up — family, he accepted."
 )
 
 
