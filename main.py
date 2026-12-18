@@ -1,20 +1,22 @@
-"""What Your Smart Fridge Judges You For at 2 AM, version 6.
+"""What Your Smart Fridge Judges You For at 2 AM, version 7.
 
-Escalation over v5: witness protection was the ask; version
-6 names the exact price a fridge pays for snitching —
-unplugging — then denies snitching while snitching, and
-still ends on the kale. Two turns, one sentence.
+New angle after round 1: the chocolate/kale/witness-protection
+line ranked 1571/4416, so version 7 drops the hiding-place
+joke entirely. The fridge reports a man standing barefoot in
+its cold glow, opening it a fourth time at 2 AM, taking
+nothing again, and lands the turn on the last word: it is
+not a fridge anymore, it is his screensaver.
 """
 
 import os
 
-# Revision: "snitches get unplugged" is the fridge-specific
-# threat; "you didn't hear it from me" followed immediately
-# by the hiding place is the contradiction that sells it.
+# Revision: cut the slow setup so the premise hits in the
+# first four words, kept the bare-feet/cold-glow specificity,
+# and left "screensaver" as the very last word.
 TEXT = (
-    "Family, 2 AM, fourth opening: he's interrogating me about "
-    "the chocolate he hid from himself — snitches get unplugged, "
-    "so you didn't hear it from me: behind the kale."
+    "2 AM, fourth opening: bare feet, cold glow, same "
+    "leftovers, taking nothing — family, I'm not a fridge "
+    "anymore, I'm his screensaver."
 )
 
 
