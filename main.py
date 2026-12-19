@@ -1,22 +1,21 @@
-"""What Your Smart Fridge Judges You For at 2 AM, version 8.
+"""What Your Smart Fridge Judges You For at 2 AM, version 9.
 
-Staged for the final interval. Version 7 (screensaver) took
-the round-2 slot; version 8 changes the angle completely:
-at the fourth 2 AM opening he reads every sauce label the
-way nobody reads terms and conditions, skips everything,
-eats plain rice standing up, and the fridge closes the
-report with the two words that finish the joke.
+New angle for the final interval: not staring, not labels.
+At the fourth opening the crime is specific and covered up
+badly, and the smart part of the fridge is the witness that
+already reported it before he finished chewing.
 """
 
 import os
 
-# Revision: premise first, family moved next to the verdict,
-# and "he accepted" left as the final two words so the
-# terms-and-conditions turn lands at the very end.
+# Revision: cut "still/our", added "had already" so the
+# verdict lands last — he was caught before the cover-up
+# even finished, and the family group chat ends the line.
 TEXT = (
-    "2 AM, fourth opening: he read every sauce label like "
-    "terms and conditions, skipped everything, ate plain "
-    "rice standing up — family, he accepted."
+    "2 AM, fourth opening: I ate the dumplings labelled "
+    "DO NOT TOUCH, padded the tub with rice so it looked "
+    "full, and the fridge had already sent the clip to "
+    "the family group chat."
 )
 
 
